@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta http-equiv="Cache-Control" content="no-cache">
+<title>Ace flows today: post-event follow-up + new tastemaker onboarding</title>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--p:#0E2723;--pl:#05483A;--d:#0A1A17;--g:#C9A96E;--gt:#6B4E1F;--cream:#FFF4DE;--paper:#FAF8F5;--base:#221D1B;--sec:#4A4A4A;--mut:#757575;--b:#E8DFC8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--base);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:linear-gradient(135deg,var(--p),var(--d));color:var(--cream);padding:40px 24px 28px}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:'Nanum Myeongjo',serif;font-weight:800;margin:0}
+h1{font-size:34px;line-height:1.15}header p{color:#e8dfc8;max-width:820px;margin:10px 0 0}
+.tabs{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.tab{border:1px solid rgba(201,169,110,.6);color:var(--cream);background:transparent;padding:8px 16px;border-radius:12px;cursor:pointer;font:500 14px Inter}
+.tab.on{background:var(--g);color:var(--d);border-color:var(--g)}
+main{padding:28px 24px 60px}
+.flow{display:none}.flow.on{display:block}
+.intro{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px 20px;margin-bottom:22px;color:var(--sec)}
+.intro b{color:var(--base)}
+.lane{position:relative;padding-left:34px}
+.lane:before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:var(--b)}
+.step{position:relative;margin-bottom:24px}
+.dot{position:absolute;left:-34px;top:2px;width:28px;height:28px;border-radius:50%;background:var(--p);color:var(--cream);font:600 13px Inter;display:flex;align-items:center;justify-content:center;border:2px solid var(--g)}
+.step h3{font-size:21px;color:var(--p)}
+.meta{font-size:13px;color:var(--mut);margin:4px 0 10px}
+.meta span{display:inline-block;background:#fff;border:1px solid var(--b);border-radius:999px;padding:1px 10px;margin:0 6px 4px 0}
+.row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+@media(max-width:860px){.row{grid-template-columns:1fr}}
+.thread{background:#fff;border:1px solid var(--b);border-radius:12px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.msg{max-width:88%;margin:6px 0;padding:9px 12px;border-radius:16px;white-space:pre-wrap;font-size:14px;line-height:1.45}
+.them{background:#F0EDE6;color:var(--base);border-bottom-left-radius:4px}
+.ace{background:var(--p);color:var(--cream);margin-left:auto;border-bottom-right-radius:4px}
+.email{background:var(--cream);border:1px solid var(--b);border-radius:10px;padding:12px 14px;white-space:pre-wrap;font-size:14px}
+.email .hd{font-size:12px;color:var(--gt);font-weight:600;margin-bottom:6px;white-space:normal}
+.who{font-size:11px;color:var(--mut);margin:8px 2px 0}.who.r{text-align:right}
+.wc{font-size:11px;color:var(--gt);text-align:right;margin-top:-2px}
+.notes{background:#fff;border:1px solid var(--b);border-radius:12px;padding:14px 16px;font-size:14px}
+.notes h4{margin:0 0 6px;font:600 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--gt)}
+.notes ul{margin:0 0 10px;padding-left:18px}.notes li{margin:4px 0}
+.flag{display:inline-block;font:600 11px Inter;padding:1px 8px;border-radius:999px;margin-right:4px}
+.f-gap{background:rgba(152,27,27,.08);color:#981B1B}.f-ok{background:rgba(26,77,54,.1);color:#1A4D36}.f-q{background:rgba(201,169,110,.2);color:var(--gt)}
+.end{background:var(--cream);border:1px dashed var(--g);border-radius:12px;padding:16px 18px;margin-top:6px}
+.end h3{font-size:19px;margin-bottom:6px}
+.qs{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px 20px}
+.qs h2{font-size:24px;color:var(--p);margin-bottom:8px}.qs ol{margin:0;padding-left:20px}.qs li{margin:8px 0}
+.small{font-size:12px;color:var(--mut)}
+</style></head><body>
+<header><div class="wrap">
+<h1>Ace flows today, word for word</h1>
+<p>The two flows from the 12/4 GTM Daily: <b>post-event follow-up</b> and <b>new tastemaker onboarding</b>. Each bubble is copy Ace (or Jordan) actually sent in the last 10 days, pulled from the Ace Inbox and send logs. Template bubbles are marked. Red = where people drop or where we ask before we give. Built for the Ace flow working session (Allan, Will, Jordan, Shay).</p>
+<div class="tabs"><button class="tab on" data-f="ev">1 · Post-event follow-up</button><button class="tab" data-f="tm">2 · New tastemaker onboarding</button><button class="tab" data-f="qs">Decisions for the session</button></div>
+</div></header>
+<main><div class="wrap">
+
+<section class="flow on" id="ev">
+<div class="intro"><b>Live example: Founder Recovery (Wed 12/2, Apollo House).</b> Same pattern for Masterworks, Deployment Room and the holiday party: the invite says "text Ace &lt;KEYWORD&gt;", Ace registers them on Luma (pending), Jordan approves, Ace confirms. The morning after, Jordan emails each attendee one personal vendor pick, and Ace's follow-up texts start only if they go quiet. <b>Today the only path to a booked call is the attendee replying to that email or a nudge.</b></div>
+<div class="lane">
+
+<div class="step"><div class="dot">1</div><h3>Keyword text → registration</h3>
+<div class="meta"><span>Trigger: invite / LinkedIn CTA "text Ace FOUNDER RECOVERY"</span><span>Ace replies in ~1 min</span></div>
+<div class="row"><div class="thread">
+<div class="who">Attendee</div><div class="msg them">Founder recovery</div>
+<div class="who r">Ace</div><div class="msg ace">Hey! Founder Recovery is Wed 12/2, 7pm at Apollo House in Flatiron: sauna, cold plunge, hot tub and red light therapy, plus a few IV therapy giveaways. To get you on the list, a few quick ones: 1. Your name, company, and role? 2. Is it a C Corp, LLC, or not yet incorporated? 3. Company website and best email?</div>
+<div class="who">Attendee</div><div class="msg them">Kevin Weatherman Upscale AI, founder, c corp kevin@upscale.ai</div>
+<div class="who r">Ace</div><div class="msg ace">Got it Kevin, you're on the list for Founder Recovery. We'll confirm your spot within 24 hours, and the invite will come from Luma. Happy Thanksgiving!</div>
+</div><div class="notes"><h4>What works</h4><ul><li><span class="flag f-ok">ok</span>Fast, sells the event first, then asks</li><li><span class="flag f-ok">ok</span>Gets company, entity type and email in one reply</li></ul>
+<h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>No Atrios value yet: they don't learn that Ace can help them with tools</li><li><span class="flag f-q">idea</span>One added line: "I'm Ace, I also match founders with the tools teams like yours use. What's the one tool decision on your plate?"</li></ul></div></div></div>
+
+<div class="step"><div class="dot">2</div><h3>Approval + reminder</h3>
+<div class="meta"><span>After Jordan approves on Luma</span><span>+ reminder before the event</span></div>
+<div class="row"><div class="thread">
+<div class="who r">Ace</div><div class="msg ace">Good news Kevin, you're in for Founder Recovery! Wed 12/2 at 7pm, Apollo House in Flatiron. Your confirmation is in your email from Luma. See you there 🧖</div>
+<div class="who r">Ace (to Joshua, 5 days after his "you're in")</div><div class="msg ace">Hey Joshua, you're in for Founder Recovery on Wed 12/2! Your confirmation from Luma has the details. See you there – Ace</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>Joshua got "you're in" twice (11/25 and 11/30), and the second added nothing</li><li><span class="flag f-gap">gap</span>Two touches with no value and no ask about their company</li></ul></div></div></div>
+
+<div class="step"><div class="dot">3</div><h3>Morning-after email (from Jordan's inbox)</h3>
+<div class="meta"><span>Every registered attendee</span><span>1 personal vendor pick + holiday party invite</span></div>
+<div class="row"><div class="email"><div class="hd">From: Jordan · Subject: Thanks for coming to Founder Recovery!</div>Hi Kevin,
+
+Thanks for joining us at Founder Recovery last night with Omega, Atrios, and Fidelity Private Shares. Hope you left a little more recovered than you came in, and that you enjoy your upcoming massage!
+
+As Upscale scales ad production, the one I'd point you to is Superposition for your next hires (they surface engineers and GTM folks who are actually open to moving). Happy to set that up whenever it's useful.
+
+We're also hosting our holiday party next Tuesday, 12/8, 7-10pm in Chelsea, with our community of speedrun and YC founders (and we'll be giving out randomly-assigned hand-wrapped gifts, grand prize is a Rolex!). We'd love to have you - if you'd like to come, text Ace at (530) 306-4813 with "Holiday party - Omega" and we'll get you a comped Atrios founder friend ticket.
+
+Take care,
+Jordan</div>
+<div class="notes"><h4>What works</h4><ul><li><span class="flag f-ok">ok</span>Personal, one specific pick tied to their company</li></ul>
+<h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>The vendor CTA is soft ("whenever it's useful"). The only hard CTA is the party, so that's what people act on</li><li><span class="flag f-gap">gap</span>Booking needs a reply to Jordan, then a handoff to Ace. There's no "reply YES and I'll book it"</li><li><span class="flag f-q">idea</span>Send the same pick + 2 real slots by text, in the thread they already have with Ace</li></ul></div></div></div>
+
+<div class="step"><div class="dot">4</div><h3>Ace follow-up texts if they go quiet (max 3)</h3>
+<div class="meta"><span>1pm digest → 3pm send, weekdays</span><span>#1 after ~2 days</span></div>
+<div class="row"><div class="thread">
+<div class="who r">Ace · follow-up #1 (queued today)</div><div class="msg ace">Hey Kevin, how was Founder Recovery? Anything you're tackling next at Upscale (hiring, a raise, new tools)? Happy to point you at what fits.</div>
+<div class="who r">Ace · #2 (template)</div><div class="msg ace">{one new, specific reason: a pick for their company or a perk they can claim now}</div>
+<div class="who r">Ace · #3 (template)</div><div class="msg ace">No pressure! I'm here whenever you need a tool. Just text me.</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>#1 asks an open question instead of repeating the pick Jordan already chose (Superposition)</li><li><span class="flag f-gap">gap</span>Starts 2+ days after the event, when it's no longer fresh</li><li><span class="flag f-q">idea</span>Day-after text: "Great seeing you at Founder Recovery! Jordan thought Superposition fits your next hires. Want me to grab Tue 2pm or Wed 11am?"</li></ul></div></div></div>
+
+<div class="step"><div class="dot">5</div><h3>They reply → recommend → book</h3>
+<div class="meta"><span>Recommend template (Allan 11/4)</span><span>then the locked booking flow</span></div>
+<div class="row"><div class="thread">
+<div class="who r">Ace · recommend (template)</div><div class="msg ace">Here's what I'd look at for {company} (what {peers a stage ahead} usually start with):
+
+1. {Vendor}: {what it solves for them}. ${meeting payout} for a 30-min intro + {bonus} if you sign up
+
+2. {Vendor}: {what it solves}. ${payout} for the intro + {perk} if you sign up
+
+3. {Vendor}: {what it solves}. ${payout} for the intro + {bonus} if you sign up
+
+Want me to set up the intro with {top pick}?</div>
+<div class="who">Attendee</div><div class="msg them">Yes, 1</div>
+<div class="who r">Ace</div><div class="msg ace">{Vendor} has {slot 1} or {slot 2} ET. Which works?</div>
+<div class="who r">Ace · booked (locked flow, step 1)</div><div class="msg ace">You're booked with {Vendor} 🎉 {day} {time}. The invite is in your calendar. … Your ${payout} is paid ONLY if all of these are true: ✅ … ✅ You show up on time, camera on, fully engaged</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>Each pick in the recommend list leads with $ (CTC + Taylor 12/1: value first, $ once at the end)</li><li><span class="flag f-gap">gap</span><b>After the first booking, nobody is offered a 2nd or 3rd vendor</b> until they're paid ~14 days later. Only Skyler's leads get next-vendor picks right after the call</li><li><span class="flag f-q">idea</span>Add "2 more that fit {company}" right after the booked message (Allan in GTM Daily: once they book one, present more)</li></ul></div></div></div>
+</div>
+<div class="end"><h3>Where it leaks</h3><p class="small">Everyone who texts the keyword gets registered, and most go quiet after "you're in". Ace never asks about a business need before the event, and afterward the vendor ask sits in Jordan's email instead of the Ace text thread. I can pull per-event numbers (texted → registered → attended → replied → booked) for the session.</p></div>
+</section>
+
+<section class="flow" id="tm">
+<div class="intro"><b>Live example: Sophia Wu (organic, landing-page CTA, 11/28).</b> New tastemakers arrive three ways: as landing/LinkedIn CTA texters (below), through a teammate's intro in a group text (variant at the end), or by signing up first and texting later. The flow ends at "text me a founder's name". <b>Nothing gives a new tastemaker a ready-made first intro (named people + a paste-ready text), so most never send one.</b> Sophia signed up 11/28, synced 0 LinkedIn connections, and hasn't sent an intro since.</div>
+<div class="lane">
+
+<div class="step"><div class="dot">1</div><h3>First text → perks hook</h3>
+<div class="meta"><span>Trigger: "Hi Ace, show me some perks" (landing CTA)</span></div>
+<div class="row"><div class="thread">
+<div class="who">New contact</div><div class="msg them">Hi Ace, show me some perks</div>
+<div class="who r">Ace</div><div class="msg ace">Hey! A few favorites: 50% off Apollo for a year, a free year of Framer Pro, and ElevenLabs startup credits. Some companies even pay founders $100-330 just to take a 30-min call.
+
+What's your name, and what are you building? I'll match you with the best ones.</div>
+<div class="who">New contact</div><div class="msg them">Best banking for startups?</div>
+<div class="who r">Ace</div><div class="msg ace">Depends on your stage:
+- Rho: great once you've raised. Banking, cards and treasury in one place. They also pay founders with $500K+ in the bank to take a 30-min intro call (their calendar's full right now, but I can queue you).
+- Brex: strong cards + spend management, and we have a perk.
+- Mercury or Relay: simple and free if you're pre-raise.
+
+Are you US-incorporated, and roughly how much have you raised?</div>
+</div><div class="notes"><h4>What works</h4><ul><li><span class="flag f-ok">ok</span>Gives value before asking (Shay's hook rule)</li></ul><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>"$100-330 just to take a call" in message 1 is the $-led opener CTC wants gone</li><li><span class="flag f-gap">gap</span>Assumes a founder. There's no fork like "are you building something, or do you know a lot of founders?"</li></ul></div></div></div>
+
+<div class="step"><div class="dot">2</div><h3>They're a connector → tastemaker pitch</h3>
+<div class="row"><div class="thread">
+<div class="who">New contact</div><div class="msg them">I'm a fractional creative partnerships lead, helping AI and consumer brands build creator programs… What perks would be good for me and which companies would pay for those 30 min calls? I also would love to know more about the tastemakers thing that you have going on</div>
+<div class="who r">Ace</div><div class="msg ace">Love that. Honestly, the tastemaker side fits you better than the paid calls. Most companies paying for calls want founders or teams with funding, US payroll, a sales team, etc.
+
+How tastemaking works: you know founders and brand leaders, so when someone in your network needs something (banking, hiring, benefits, CRM), you intro them to me. I match them with a company on Atrios, book the call, and you get paid when it happens, often $165-330 per intro. No selling, I handle the back and forth.
+
+Perks that fit your work: ElevenLabs credits for creator/voice projects, a free year of Framer Pro for client pages, and 50% off Apollo for outreach.
+
+What's your name and email? I'll get you set up as a tastemaker.</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>One text, ~110 words</li><li><span class="flag f-gap">gap</span>Explains the model in the abstract. No example of who in <i>her</i> world would make a good first intro</li><li><span class="flag f-q">idea</span>Shorter: one line on how it works, then "who's one founder you'd grab coffee with who just raised or is hiring?"</li></ul></div></div></div>
+
+<div class="step"><div class="dot">3</div><h3>Signup link</h3>
+<div class="row"><div class="thread">
+<div class="who">New contact</div><div class="msg them">Sophia Wu
+hello.sophiawu@gmail.com</div>
+<div class="who r">Ace</div><div class="msg ace">Nice to meet you, Sophia! Sign up here with hello.sophiawu@gmail.com (takes 2 min):
+https://www.atrios.com/tastemaker/onboarding/signup
+
+Syncing your LinkedIn during signup lets me spot founders in your network who fit paid calls, so I can send you specific intro ideas. Text me once you're in.</div>
+<div class="who">Sophia</div><div class="msg them">Ok great. I'm in</div>
+</div><div class="notes"><h4>What works</h4><ul><li><span class="flag f-ok">ok</span>Signed up within a minute because the ask was clear</li></ul><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>LinkedIn sync is optional and she skipped it, so the "specific intro ideas" promise can't be kept</li></ul></div></div></div>
+
+<div class="step"><div class="dot">4</div><h3>Welcome → "text me a founder"</h3>
+<div class="row"><div class="thread">
+<div class="who r">Ace</div><div class="msg ace">You're in, welcome! 🎉 Two easy ways to start:
+
+1. Sync your LinkedIn in your dashboard, and I'll send you a short list of people in your network who fit paid calls.
+2. Or just text me a founder's name + company whenever someone comes to mind (just raised, hiring, switching banks, setting up benefits, etc.). I'll handle the intro.
+
+Your invite link for friends who want to join as tastemakers: https://www.atrios.com/refer/uDSt_BvU</div>
+<div class="small" style="margin-top:8px">→ No reply since 11/28.</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>Two homework options plus a referral link, so there's no single next step</li><li><span class="flag f-gap">gap</span>"Whenever someone comes to mind" has no deadline, so it doesn't happen</li><li><span class="flag f-q">idea</span>Day-1 layup: 3 named people from her network or company research, plus the exact text to send each</li><li><span class="flag f-q">idea</span>Or offer the TM→vendor program as step one: meet a vendor that fits her network</li></ul></div></div></div>
+
+<div class="step"><div class="dot">5</div><h3>Follow-ups if no intro (max 3)</h3>
+<div class="meta"><span>1pm digest → 3pm send</span></div>
+<div class="row"><div class="thread">
+<div class="who r">Ace · #1 (queued today, 6 days after signup)</div><div class="msg ace">Sophia, got one founder in mind who just raised or is hiring? Send me the name and I'll draft the intro text for you.</div>
+<div class="who r">Ace · #2 (template)</div><div class="msg ace">Hey {first} Next time a friend asks you 'do you know a good {payroll/bank/benefits} tool?', send them to me. They get {perk} and you get paid when they take the call.</div>
+<div class="who r">Ace · #3 (template)</div><div class="msg ace">No pressure! I'm here whenever a friend needs a tool. Just text me their name.</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>The first nudge lands 6 days after signup, while intent peaks on day 0-1</li><li><span class="flag f-gap">gap</span>All three still leave the thinking to her</li></ul></div></div></div>
+</div>
+
+<div class="end"><h3>Variant: teammate intro in a group text (e.g. Jordan → community leader)</h3>
+<div class="row" style="margin-top:8px"><div class="thread">
+<div class="who r">Ace · opener (template, community cohort)</div><div class="msg ace">Hey {first}! I'm Ace from Atrios. I partner with community leaders like you to get rewarded for sharing the best tools and perks with {their members, e.g. your portfolio founders}. I've got a lot of good perks for {member type} specifically.</div>
+<div class="who r">Ace</div><div class="msg ace">Who's in your community mostly: founders, product managers, GTM folks, your portfolio? Tell me a bit and I'll mock up a perks page for you.</div>
+</div><div class="notes"><h4>Gaps</h4><ul><li><span class="flag f-gap">gap</span>Perks pages need Jordan's OK first, so this often stalls at step 2</li><li><span class="flag f-gap">gap</span>"Rewarded" is vague, and the leader gets no first concrete action</li></ul></div></div></div>
+</section>
+
+<section class="flow" id="qs">
+<div class="qs"><h2>Decisions for the working session</h2><ol>
+<li><b>Post-event, day after:</b> move the vendor pick from Jordan's email into an Ace text with 2 real slots (keeping the email as the warm thank-you), or keep the email as the only touch?</li>
+<li><b>Registration:</b> add one line of Ace value when someone texts the event keyword?</li>
+<li><b>After the first booking:</b> show 2 more fitting vendors right away for everyone, not just Skyler's leads? This touches the locked booking flow, so it needs Allan's OK.</li>
+<li><b>New tastemaker, day 1:</b> replace "text me a founder whenever" with 3 named people + paste-ready texts, from LinkedIn sync or my research if they don't sync?</li>
+<li><b>LinkedIn sync:</b> make it required at signup, or keep it optional and push it in the welcome text?</li>
+<li><b>$-led copy still live</b> in the perks hook ("$100-330 to take a call") and the recommend list: rewrite both to value-first now?</li>
+<li><b>Follow-up timing:</b> move the first nudge to day 1 for new tastemakers and event attendees, instead of 2-6 days?</li>
+<li><b>Numbers:</b> pull per-event and per-entry-point conversion (texted → registered → replied → booked) before the session, or after these changes ship?</li>
+</ol><p class="small" style="margin-top:12px">Sources: Ace Inbox threads (Kevin Weatherman, Joshua Sklut, Sophia Wu), Founder Recovery email kit (final v13), today's 1pm follow-up digest, the Ace playbook (Recommend + community templates), the locked booking flow. Unlisted internal page.</p></div>
+</section>
+</div></main>
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('.flow').forEach(f=>f.classList.toggle('on',f.id===t.dataset.f));scrollTo(0,0)});
+document.querySelectorAll('.msg.ace').forEach(m=>{const n=m.textContent.trim().split(/\s+/).length;const w=document.createElement('div');w.className='wc';w.textContent=n+' words';m.after(w)});
+</script>
+</body></html>
