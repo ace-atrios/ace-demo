@@ -1,0 +1,222 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Atrios Verified: what changes, where</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+:root{--gilt:#E2C88F;--gold:#C9A96E;--night:#06100C;--ink:#0B2A22;--canvas:#F3ECDC;--muted:rgba(243,236,220,.62);--hair:rgba(226,200,143,.28)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--canvas);font-family:Inter,system-ui,sans-serif;font-weight:300;font-size:15px;line-height:1.6;background:linear-gradient(rgba(6,16,12,.55),rgba(6,16,12,.55)),url(ren-bg.jpg) center/cover fixed;background-color:var(--night)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(110% 90% at 50% 40%,transparent 50%,rgba(4,10,8,.6))}
+h1,h2,h3,h4,h5,h6{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;color:var(--canvas)}
+code{font-family:ui-monospace,monospace;font-size:12px;color:var(--gilt)}
+.hero{position:relative;padding:90px 6vw 70px;background:linear-gradient(90deg,rgba(6,16,12,.92) 30%,rgba(6,16,12,.35)),url(home-flowers-dark.webp) right center/cover}
+.hero h1{font-size:56px;line-height:1.05;max-width:860px;font-weight:500}.hero h1 em{color:var(--gilt);font-style:italic}
+.hero p{max-width:680px;color:var(--muted);font-size:17px}
+.tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;color:var(--gilt);margin-bottom:12px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.toc a{color:var(--canvas);text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:6px 14px;font-size:13px;background:rgba(6,16,12,.4)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5vw;position:relative;z-index:1}
+section{padding:64px 0;border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent,var(--hair),transparent) 1}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:4px}.num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:46px;color:var(--gilt)}
+h2{font-size:40px}.lead{color:var(--muted);max-width:760px;margin:6px 0 22px}
+.where{display:inline-flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}.where span{font-size:12px;border:1px solid var(--hair);border-radius:999px;padding:4px 11px;color:var(--gilt);background:rgba(6,16,12,.45)}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:rgba(11,42,34,.72);backdrop-filter:blur(14px);border:1px solid var(--hair);border-radius:14px;padding:24px;box-shadow:0 20px 40px -24px rgba(0,0,0,.7)}
+.plan h3{font-size:26px;margin-bottom:8px;color:var(--gilt);font-style:italic}.plan ol{margin:0;padding-left:20px}.plan li{margin:7px 0;color:var(--canvas)}
+.own{font-size:11px;color:var(--night);background:linear-gradient(180deg,#F0DBA6,#C9A96E);border-radius:999px;padding:1px 8px;margin-left:4px;white-space:nowrap;font-weight:500}
+.dec{margin-top:16px;font-size:13px;background:rgba(226,200,143,.08);border:1px solid var(--hair);border-radius:10px;padding:11px 13px;color:var(--muted)}.dec b{color:var(--gilt)}
+/* browser */
+.br{border-radius:14px;overflow:hidden;border:1px solid var(--hair);background:var(--night);box-shadow:0 30px 60px -25px rgba(0,0,0,.85)}
+.bar{height:34px;background:#0d1714;display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid rgba(226,200,143,.12)}.bar i{width:10px;height:10px;border-radius:50%;background:#2a332f}.bar u{margin-left:10px;flex:1;height:20px;border-radius:6px;background:#16211d;font-size:11px;color:var(--muted);text-decoration:none;display:flex;align-items:center;padding:0 10px}
+.lp{position:relative;padding:22px 28px 38px;text-align:center;background:linear-gradient(180deg,rgba(6,16,12,.55),rgba(6,16,12,.85)),url(home-flowers-dark.webp) center/cover}
+.lp .nav{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);margin-bottom:44px;text-align:left}.lp .nav img{height:20px}
+.lp .nav .pill{background:linear-gradient(180deg,#F0DBA6,#C9A96E);color:#1a1205;border-radius:999px;padding:5px 12px;font-weight:500}
+.lp .bk{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted);font-size:14px}.lp .bk b{color:var(--gilt);font-weight:500}
+.lp h4{font-size:44px;line-height:1.02;margin:6px 0 16px;font-weight:500}.lp h4 em{display:block;background:linear-gradient(180deg,#F6E3B0,#C9A96E);-webkit-background-clip:text;color:transparent}
+.ask{max-width:420px;margin:0 auto 14px;background:#F4ECDD;border-radius:10px;padding:12px 14px;text-align:left;color:#7b7262;font-size:13px;position:relative;height:62px}.ask:after{content:"↑";position:absolute;right:10px;bottom:9px;width:26px;height:26px;border-radius:50%;background:linear-gradient(180deg,#F0DBA6,#C9A96E);color:#1a1205;text-align:center;line-height:26px;font-size:13px}
+.gbtn{display:inline-block;white-space:nowrap;background:linear-gradient(180deg,#F0DBA6,#C9A96E);color:#1a1205;border-radius:999px;padding:9px 18px;font-size:13px;font-weight:500;box-shadow:0 6px 16px -6px rgba(201,169,110,.6)}.obtn{display:inline-block;border:1px solid rgba(243,236,220,.4);color:var(--canvas);border-radius:999px;padding:8px 16px;font-size:13px;margin-left:8px}
+.lp .or{font-size:11px;color:var(--muted);margin-top:8px}
+.lp2{padding:26px 28px;background:var(--night)}.lp2 h5{font-size:28px;text-align:center;margin-bottom:4px}.lp2 .sub{text-align:center;color:var(--muted);font-size:13px;margin-bottom:16px}
+.lp2 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.col{border:1px solid var(--hair);border-radius:12px;padding:16px;font-size:13px;background:rgba(11,42,34,.6)}.col h6{font-size:22px;margin:0 0 6px}.col ul{margin:0;padding-left:16px;color:var(--muted)}.col.m{border-color:rgba(226,200,143,.6);background:linear-gradient(160deg,rgba(226,200,143,.14),rgba(11,42,34,.6))}.col.m h6{color:var(--gilt)}
+.steps{display:flex;gap:10px;margin-top:14px}.steps div{flex:1;border:1px solid var(--hair);border-radius:10px;padding:10px;font-size:12px;color:var(--muted)}.steps b{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gilt);font-size:20px;line-height:1}
+/* app */
+.app{display:grid;grid-template-columns:150px 1fr;min-height:330px}.side{background:#08140f;color:var(--muted);font-size:12px;padding:16px;border-right:1px solid rgba(226,200,143,.12)}.side img{height:18px;margin-bottom:16px}.side div{padding:6px 8px;border-radius:8px}.side .on{background:rgba(226,200,143,.12);color:var(--canvas)}
+.main{padding:18px;background:linear-gradient(rgba(6,16,12,.7),rgba(6,16,12,.7)),url(ren-bg.jpg) center/cover}
+.ban{display:flex;justify-content:space-between;align-items:center;gap:10px;background:linear-gradient(160deg,rgba(226,200,143,.18),rgba(11,42,34,.8));border:1px solid rgba(226,200,143,.55);border-radius:12px;padding:12px 14px;font-size:13px;margin-bottom:14px;color:var(--muted)}.ban b{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;color:var(--canvas)}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pk{background:rgba(11,42,34,.82);border:1px solid var(--hair);border-radius:12px;padding:12px;font-size:12px;color:var(--muted);min-height:112px}.pk h6{margin:2px 0 3px;font-size:18px;color:var(--canvas)}.pk .rw{color:var(--gilt);font-size:12px;margin-top:4px}.pk.lock .rw{filter:blur(3.5px)}
+.lk{display:inline-block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#2e1f0a;background:url(ren2-plaque.webp) center/100% 100%;padding:3px 9px;border-radius:3px;text-shadow:0 1px 0 rgba(255,232,170,.45)}.pk .free{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#9fd1b4}
+/* phone */
+.phones{display:flex;gap:18px;flex-wrap:wrap}.ph{width:250px;border-radius:34px;background:#111;padding:10px;box-shadow:0 24px 50px -20px rgba(0,0,0,.8);border:1px solid #2a2a2a}.scr{background:#fff;border-radius:26px;height:420px;overflow:hidden;display:flex;flex-direction:column}
+.top{font-size:11px;text-align:center;padding:10px 0 6px;color:#555;border-bottom:1px solid #eee}.top b{display:block;font-size:12px;color:#111;font-weight:500}
+.msgs{flex:1;padding:10px;display:flex;flex-direction:column;gap:6px;overflow:hidden;font-size:12px;line-height:1.38}.in{align-self:flex-start;background:#E9E9EB;color:#111;border-radius:16px;padding:7px 10px;max-width:86%}.out{align-self:flex-end;background:#0B7CFF;color:#fff;border-radius:16px;padding:7px 10px;max-width:86%}.hl{background:#FFE7A8;border-radius:3px;padding:0 2px}
+.cap{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:var(--gilt);text-align:center;margin-top:10px;width:250px}
+/* form phones: parchment */
+.fm{padding:16px;font-size:12px;flex:1;color:#2e2418;background:url(parchment.webp) center/cover}.fm h6{font-size:22px;margin:2px 0 6px;color:#2e2418;font-weight:600}.fm .st{font-family:'Cormorant Garamond',serif;font-style:italic;color:#6B4E1F;font-size:14px}
+.prog{height:3px;background:rgba(107,78,31,.2);border-radius:4px;margin:6px 0 12px}.prog i{display:block;height:100%;background:#A07842;border-radius:4px}
+.fld{background:rgba(255,250,238,.75);border:1px solid rgba(107,78,31,.25);border-radius:8px;padding:6px 9px;margin:6px 0;color:#6d604c}.fld b{display:block;font-weight:500;color:#2e2418;font-size:11px}
+.scroll{background:url(scroll_mid.webp) center/100% 100%;padding:18px 18px;margin:-4px -6px}.chk{display:flex;gap:7px;margin:7px 0;color:#3b2f20;font-family:'Cormorant Garamond',serif;font-size:15px;line-height:1.2}.chk i{flex:0 0 13px;height:13px;border:1.5px solid #8a6a2e;border-radius:3px;margin-top:2px}
+.opt{background:rgba(255,250,238,.75);border:1px solid rgba(107,78,31,.25);border-radius:8px;padding:6px 9px;margin:5px 0;color:#3b2f20}.opt.sel{border-color:#6B4E1F;background:rgba(201,169,110,.3)}
+.seal{width:54px;height:54px;background:url(wax-seal.webp) center/contain no-repeat;display:inline-block;vertical-align:middle;margin-left:8px}
+.fbtn{display:inline-block;background:#0B2A22;color:#F3ECDC;border-radius:999px;padding:8px 16px;font-size:12px;margin-top:8px}
+.res{border-radius:12px;padding:16px;margin-top:10px;font-size:13px;border:1px solid}.g1{background:rgba(26,77,54,.45);border-color:rgba(159,209,180,.5);color:#cfe9da}.y1{background:rgba(201,169,110,.15);border-color:rgba(226,200,143,.55);color:#f1dfb5}.r1{background:rgba(152,27,27,.22);border-color:rgba(230,150,150,.45);color:#f2cfcf}.res b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;margin-bottom:4px;color:inherit}
+/* member card */
+.mc{width:340px;height:214px;border-radius:18px;position:relative;overflow:hidden;color:var(--canvas);background:radial-gradient(120% 90% at 85% 0%,#05483A,#0E2723 45%,#040D0B);box-shadow:0 24px 50px -20px rgba(0,0,0,.85),inset 0 0 0 1px rgba(226,200,143,.4)}
+.mc .l{position:absolute;left:20px;top:18px;height:22px}.mc .t{position:absolute;right:20px;top:22px;font-size:10px;letter-spacing:3px;color:var(--gilt)}
+.mc .n{position:absolute;left:20px;bottom:44px;font-family:'Cormorant Garamond',serif;font-size:30px}.mc .s{position:absolute;left:20px;bottom:22px;font-size:10px;letter-spacing:2px;color:var(--muted)}.mc .stp{position:absolute;right:20px;bottom:22px;font-size:10px;border:1px solid var(--gilt);border-radius:999px;padding:3px 9px;color:var(--gilt)}
+.mc.tm{background:linear-gradient(115deg,#8a6a2e,#e9d08f 22%,#b8913f 40%,#f6e3a8 55%,#a9802f 72%,#e2c47e 88%);color:#2A1E0C}.mc.tm .l{filter:brightness(.18) sepia(1)}.mc.tm .t,.mc.tm .s{color:#2A1E0C}.mc.tm .stp{color:#2A1E0C;border-color:#2A1E0C}
+/* timeline + table */
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}@media(max-width:900px){.tl{grid-template-columns:1fr 1fr}}.tl div{background:rgba(11,42,34,.72);border:1px solid var(--hair);border-radius:12px;padding:14px;font-size:13px;color:var(--muted)}.tl b{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:500;color:var(--canvas);margin-bottom:2px}.tl i{font-style:normal;font-size:11px;color:var(--gilt);display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:13px;background:rgba(11,42,34,.72);border:1px solid var(--hair);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(226,200,143,.12);vertical-align:top;color:var(--muted)}th{font-weight:500;color:var(--gilt);font-size:12px;letter-spacing:.5px;background:rgba(6,16,12,.5)}td:first-child{color:var(--canvas)}
+.foot{padding:30px 0 60px;color:var(--muted);font-size:12px}
+</style></head><body>
+<div class="hero"><div class="wrap" style="padding:0">
+<div class="tag">Internal mock · nothing is live · December 3, 2026 · "Verified" frame</div>
+<h1>Atrios Verified: <em>what changes</em>, where it shows up, and what it takes</h1>
+<p>Atrios AI tells you what companies like yours are using and recommends the tools that could help you, free for anyone. Verify your profile and you also get rewarded: hundreds of dollars for evaluating tools, plus rewards like a Rolex or an Eight Sleep when you actually start using what we recommend. Here's every surface that changes, mocked up, with the work needed under each one.</p>
+<div class="toc"><a href="#s1">1 Landing page</a><a href="#s2">2 Web app</a><a href="#s3">3 Ace texts</a><a href="#s4">4 Verification form</a><a href="#s5">5 Screening + card</a><a href="#s6">6 Tastemakers</a><a href="#s7">7 Conversion</a><a href="#s8">8 Plan</a></div>
+</div></div>
+<div class="wrap">
+
+<section id="s1"><div class="sh"><span class="num">1</span><h2>Landing page</h2></div>
+<p class="lead">The free AI leads: see what your competitors use and get tool recs. Verifying is the upgrade, framed around getting rewarded for evaluating tools you actually need. No dollar amounts in the hero.</p>
+<div class="where"><span>atrios.com home</span><span>/how-it-works</span><span>signup page</span></div>
+<div class="grid"><div class="br"><div class="bar"><i></i><i></i><i></i><u>atrios.com</u></div>
+<div class="lp"><div class="nav"><img src="atrios-logo-light-2026.svg" alt="Atrios"><span>Home · How it works · Meet Ace · <b style="color:#E2C88F">✓ Verified</b> · Perks · For vendors</span><span class="pill">Get started</span></div>
+<div class="bk">Backed by <b>a16z speedrun</b></div><h4>See what your<em>competitors are using.</em></h4>
+<div class="ask">Hey Ace, what do companies like mine use for banking?</div><span class="gbtn">Text Ace now →</span><span class="obtn">Verify your profile to get rewarded</span><div class="or">free for anyone · or text +1 (530) 306-4813</div></div>
+<div class="lp2"><h5>Free with Ace. <span style="color:#E2C88F;font-style:italic">Rewarded once verified ✓</span></h5><div class="sub">Ace tells you what your competitors use, free for everyone. Verified founders get rewarded for the tools they evaluate.</div><div class="row"><div class="col"><h6>Free with Ace</h6><ul><li>What companies like yours use</li><li>Tool recommendations for your stage</li><li>Book calls with vendors</li><li>Public startup perks</li></ul></div>
+<div class="col m"><h6>Verified ✓</h6><ul><li><b style="color:#F3ECDC">Hundreds of dollars</b> for evaluating tools on qualified calls</li><li>Verified-only perks, plus Rolex / Eight Sleep rewards when you adopt a recommended tool</li><li>Priority booking + verified check mark</li></ul></div></div>
+<div class="steps"><div><b>i.</b>Text Ace or book a call</div><div><b>ii.</b>5-min verification + code of conduct</div><div><b>iii.</b>Approved, rewards on every qualified call</div></div></div></div>
+<div class="card plan"><h3>To make it happen</h3><ol>
+<li>Write the hero, the free-vs-verified block and the 3 steps (copy above is a starting point) <span class="own">Taylor</span></li>
+<li>Design pass in the design system, plus a mobile version <span class="own">Taylor + Ace</span></li>
+<li>Update /how-it-works + FAQ: "who gets paid and when", "what does verified mean" <span class="own">Ace drafts</span></li>
+<li>Ship to the frontend (packages/frontend landing) <span class="own">Eng</span></li>
+<li>Check that the signup page and the text-Ace CTA match the new framing <span class="own">Ace</span></li></ol>
+<div class="dec"><b>Decision:</b> are perks verified-only, or are public perks (Brex, startup credits) free for everyone, with only rewards and bonuses gated? Mock assumes public perks stay free.</div></div></div></section>
+
+<section id="s2"><div class="sh"><span class="num">2</span><h2>Web app (unverified vs verified)</h2></div>
+<p class="lead">Unverified users see everything and can book. Rewards and verified perks show as locked, with one clear path to join.</p>
+<div class="where"><span>app home</span><span>perks page</span><span>vendor page</span><span>booking confirmation</span></div>
+<div class="grid"><div class="br"><div class="bar"><i></i><i></i><i></i><u>atrios.com/dashboard</u></div>
+<div class="app"><div class="side"><img src="atrios-logo-light-2026.svg" alt=""><div class="on">Home</div><div>Perks</div><div>My calls</div><div>Ask Ace</div><div style="margin-top:20px;color:#C9A96E">✓ Verify your profile</div></div>
+<div class="main"><div class="ban"><div><b>You're 5 minutes from getting verified</b><br><span style="color:#4A4A4A">Get rewarded on qualified calls and unlock verified perks.</span></div><span class="gbtn">Verify my profile</span></div>
+<div class="perks"><div class="pk"><span class="free">Free for everyone</span><h6>Google Cloud credits</h6>Up to $350K in GCP credits</div>
+<div class="pk lock"><span class="lk">✓ Verified</span><h6>Rho</h6>Business banking + treasury<div class="rw">Verified reward: $330 per qualified call</div></div>
+<div class="pk lock"><span class="lk">✓ Verified</span><h6>Deel</h6>Global payroll + EOR<div class="rw">Verified reward + welcome bonus</div></div>
+<div class="pk"><span class="free">Free for everyone</span><h6>Apollo</h6>50% off year one</div>
+<div class="pk lock"><span class="lk">✓ Verified</span><h6>Superposition</h6>AI recruiting for engineers<div class="rw">Verified reward: $165 per qualified call</div></div>
+<div class="pk lock"><span class="lk">✓ Verified</span><h6>Corridor</h6>Benefits broker<div class="rw">Verified reward + bonus</div></div></div></div></div></div>
+<div class="card plan"><h3>To make it happen</h3><ol>
+<li>Add a <code>verified_status</code> on users: none / pending / verified / revoked <span class="own">Eng</span></li>
+<li>Unverified states: banner, locked reward rows, "✓ Verified" pill on cards <span class="own">Eng + Taylor design</span></li>
+<li>Booking stays open to everyone, and the confirmation screen gets a "verify your profile to get rewarded" block <span class="own">Eng</span></li>
+<li>Verified state: check mark + card on profile, rewards visible <span class="own">Eng</span></li>
+<li>Admin: verified status column + filter, yellow review queue <span class="own">Eng</span></li></ol>
+<div class="dec"><b>Decision:</b> do we show the reward amount blurred (teaser) or hidden entirely? Value-first says hidden until verified, and the mock shows blurred.</div></div></div></section>
+
+<section id="s3"><div class="sh"><span class="num">3</span><h2>Ace texts + emails</h2></div>
+<p class="lead">The locked booking flow stays. Each step gets one verification line. Value-first: the vendor and the purpose come first, rewards come second.</p>
+<div class="where"><span>booked message (step 1)</span><span>24h reminder (new)</span><span>post-call (step 4)</span><span>cold-texter opener</span></div>
+<div class="phones">
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>Booked</div><div class="msgs">
+<div class="in">You're booked with Rho 🎉 Thu 12/10 2pm ET. Quick context: Rho is business banking + treasury. The call is for you to evaluate them for banking.</div>
+<div class="in">✅ checklist (unchanged)…</div>
+<div class="in"><span class="hl">Verify your profile to get rewarded for qualified calls like this one. Takes 5 min: atrios.com/verify</span></div></div></div></div><div class="cap">Step 1: one line added</div></div>
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>24h before call</div><div class="msgs">
+<div class="in">Your Rho call is tomorrow at 2pm ET. Come ready with what you're solving.</div>
+<div class="in"><span class="hl">Heads up: your profile isn't verified yet. Only verified profiles are rewarded for calls. 5 min here: atrios.com/verify</span></div>
+<div class="out">done!</div><div class="in">You're verified, Sam ✓</div></div></div></div><div class="cap">New: only if the form isn't done</div></div>
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>Good call, unverified</div><div class="msgs">
+<div class="in">Thanks for meeting with Rho today! How did it go, and what would need to be true to switch?</div>
+<div class="out">really good actually, still thinking</div>
+<div class="in"><span class="hl">Great call. Verify your profile in the next 48h and we'll honor today's reward: atrios.com/verify</span></div></div></div></div><div class="cap">Step 4: one-time honor offer</div></div>
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>Cold texter</div><div class="msgs">
+<div class="out">Hi Ace, show me some perks</div>
+<div class="in">Hey! I'm Ace. Tell me what you're building and I'll match you with the tools companies like yours use, free.</div>
+<div class="in">A few people grab right away: Google Cloud credits, Apollo 50% off, Granola. <span class="hl">Verify your profile and you can also get rewarded for evaluating tools.</span> What's your name + company?</div></div></div></div><div class="cap">Opener: value first, verified line second</div></div></div>
+<div class="card plan" style="margin-top:22px"><h3>To make it happen</h3><ol>
+<li>Edit the flow templates (gen.py lead_booked, postcall, new 24h reminder) + the v2 copy Jordan just did <span class="own">Ace</span></li>
+<li>Allan OK, then reseal the flow lock <span class="own">Allan</span></li>
+<li>Gate payouts on verified status in the step 5-6 messages ("confirmed, paid within 14 days" only if verified) <span class="own">Ace + Shay</span></li>
+<li>Rewrite cold-texter + landing CTA openers and the HQ rules entry <span class="own">Ace</span></li>
+<li>Booked email (support@) gets the same line <span class="own">Ace</span></li></ol></div></section>
+
+<section id="s4"><div class="sh"><span class="num">4</span><h2>Verification (5 minutes, mobile first)</h2></div>
+<p class="lead">Triggered after the first booking (main path) or from the website anytime. Confirm details, agree to the code of conduct, then a 3-question "how calls work" check.</p>
+<div class="where"><span>atrios.com/verify</span><span>linked from texts, email, app banner</span></div>
+<div class="phones">
+<div><div class="ph"><div class="scr"><div class="fm"><span class="st">Step i of iii</span><div class="prog"><i style="width:33%"></i></div><h6>Confirm your details</h6>
+<div class="fld"><b>Name</b>Sam Rivera</div><div class="fld"><b>Company + title</b>Northwind · COO</div><div class="fld"><b>Work email</b>sam@northwind.co</div><div class="fld"><b>LinkedIn</b>linkedin.com/in/…</div><div class="fld"><b>Team size</b>7 full-time (W-2)</div><div class="fld"><b>Raised</b>Seed</div></div></div></div><div class="cap">Prefilled from booking</div></div>
+<div><div class="ph"><div class="scr"><div class="fm"><span class="st">Step ii of iii</span><div class="prog"><i style="width:66%"></i></div><h6>Code of conduct</h6><div class="scroll"><div class="chk"><i></i>I only book calls for things I'm actually evaluating</div><div class="chk"><i></i>My answers about my company are accurate</div><div class="chk"><i></i>I show up on time, camera on, fully engaged</div><div class="chk"><i></i>I give the vendor honest feedback, yes or no</div><div class="chk"><i></i>Misrepresenting means no reward and losing your verified status</div></div><div style="text-align:right"><span class="seal"></span></div></div></div></div><div class="cap">Plain-language, 5 checkboxes</div></div>
+<div><div class="ph"><div class="scr"><div class="fm"><span class="st">Step iii of iii</span><div class="prog"><i style="width:100%"></i></div><h6>How calls work</h6>
+<div style="margin:6px 0 4px">When is a call rewarded?</div><div class="opt">Every time I take a call</div><div class="opt sel">When I fit the vendor's criteria and give honest feedback</div><div class="opt">Only if I buy</div>
+<div style="margin:10px 0 4px">Can't make it?</div><div class="opt sel">Reschedule with Ace 24h+ ahead</div><div class="opt">Just don't show</div><span class="fbtn">Seal it ✦</span></div></div></div><div class="cap">3 questions, must pass</div></div></div>
+<div class="card plan" style="margin-top:22px"><h3>To make it happen</h3><ol>
+<li>Final form fields + code-of-conduct wording + quiz Qs <span class="own">Taylor + Shay + Ace drafts</span></li>
+<li>Build the form page (prefill from booking/user) + submit API <span class="own">Eng</span></li>
+<li>Store answers + agreement timestamp (that's the grounds for no-pay) <span class="own">Eng</span></li>
+<li>Legal look at code-of-conduct wording vs current terms <span class="own">Taylor</span></li></ol></div></section>
+
+<section id="s5"><div class="sh"><span class="num">5</span><h2>Screening result + verified check mark</h2></div>
+<p class="lead">Green auto-approves. Yellow waits for a quick human review (Shay or Ace, daily). Red gets a polite no. Approved profiles get the ✓ and a card.</p>
+<div class="where"><span>form result screen</span><span>"you're in" text</span><span>profile</span><span>admin review queue</span></div>
+<div class="grid"><div><div class="phones" style="gap:14px">
+<div class="res g1" style="width:220px"><b>You're in ✦</b>You're verified ✓ Rewards apply to qualified calls from now on.</div>
+<div class="res y1" style="width:220px"><b>Verification pending</b>We're confirming a couple of details. You'll hear from Ace within 1 business day. Your call is still on.</div>
+<div class="res r1" style="width:220px"><b>Not a fit right now</b>You can still use Ace for free and book calls. Verification isn't available for your company yet.</div></div>
+<div style="display:flex;gap:18px;margin-top:22px;flex-wrap:wrap"><div class="mc"><img class="l" src="atrios-logo-light-2026.svg"><span class="t">VERIFIED ✓</span><div class="n">Sam Rivera</div><div class="s">NORTHWIND · SINCE DEC 2026</div><span class="stp">✦ Verified</span></div>
+<div class="mc tm"><img class="l" src="atrios-logo-light-2026.svg"><span class="t">TASTEMAKER</span><div class="n">Allan Lvov</div><div class="s">VERIFIED ✓ · Nº 0001</div><span class="stp">5 invites</span></div></div></div>
+<div class="card plan"><h3>To make it happen</h3><ol>
+<li>Lock the green rule (legit founder + legit company + 5+ W-2 on LinkedIn + funded? AND vs OR) <span class="own">Taylor/Shay</span></li>
+<li>Screening job: reuse pre-call score + LinkedIn checks → green / yellow / red <span class="own">Eng + Ace</span></li>
+<li>Yellow queue: Slack post per pending verification, ✅/❌ reactions, 1 business-day SLA <span class="own">Ace runs, Shay backup</span></li>
+<li>Verified card on profile + shareable image (dark = verified, gold = tastemaker) <span class="own">Eng + Taylor</span></li>
+<li>Grandfather leads with a clean held call → auto-verified <span class="own">Eng script, Shay OK</span></li></ol>
+<div class="dec"><b>Risk:</b> false reds from data mismatches. Red should only be for clear misreps, everything else goes yellow.</div></div></div></section>
+
+<section id="s6"><div class="sh"><span class="num">6</span><h2>Tastemakers: "5 invites"</h2></div>
+<p class="lead">TMs stop pitching vendors and start inviting founders. The ask is personal: put a friend on a text with Ace.</p>
+<div class="where"><span>TM welcome text + email</span><span>TM dashboard</span><span>day 2/5/10 nudges</span></div>
+<div class="grid"><div class="phones">
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>TM welcome</div><div class="msgs">
+<div class="in">Welcome to Atrios, Alex! You have <b>5 invites</b>.</div>
+<div class="in">Put a founder friend on a group text with me. I'll help them find the right tools for free, and they can get verified to be rewarded.</div>
+<div class="in">You're rewarded when founders you invite take qualified calls. Who's first? Send a name or a LinkedIn.</div></div></div></div><div class="cap">Day 0</div></div>
+<div><div class="ph"><div class="scr"><div class="top"><b>Ace</b>Day 5 layups</div><div class="msgs">
+<div class="in">Pulled 5 people from your network who'd get the most out of Ace right now:</div>
+<div class="in">1. Maya R., Series A fintech (hiring 6 engineers)<br>2. …<br>3. …</div>
+<div class="in">Want a copy-paste intro for any of them?</div><div class="out">yes #1</div></div></div></div><div class="cap">Day 5: relationship-scored list</div></div></div>
+<div class="card plan"><h3>To make it happen</h3><ol>
+<li>New TM welcome copy + invite counter (5 to start, unlock more after N good verified founders) <span class="own">Jordan + Ace</span></li>
+<li>Dashboard: "Invites left", founders you brought, their status <span class="own">Eng</span></li>
+<li>Day 2/5/10 nudge cadence using relationship scores <span class="own">Ace</span></li>
+<li>TM reward only when their founder shows up and qualifies <span class="own">Shay rules</span></li>
+<li>Keep the 11/25 rule: invites are personal, never in outbound sequences <span class="own">Ace enforces</span></li></ol></div></div></section>
+
+<section id="s7"><div class="sh"><span class="num">7</span><h2>Unverified → verified conversion</h2></div>
+<p class="lead">Five moments where Ace or the app makes the ask. One line each, never pushy, never more than once per moment.</p>
+<table><tr><th>Moment</th><th>Where</th><th>What they see</th><th>Owner</th></tr>
+<tr><td>First booking</td><td>booked text/email + app confirmation</td><td>"Verify your profile to get rewarded for qualified calls like this one. 5 min."</td><td>Ace + Eng</td></tr>
+<tr><td>24h before call, form not done</td><td>text</td><td>"Only verified profiles are rewarded for calls."</td><td>Ace</td></tr>
+<tr><td>Opens a locked perk/reward</td><td>app</td><td>Locked card → "Verify to unlock"</td><td>Eng</td></tr>
+<tr><td>Asks "how do I get paid?"</td><td>Ace chat/text</td><td>Explain verification + link</td><td>Ace</td></tr>
+<tr><td>Good call by an unverified user</td><td>post-call text</td><td>One-time 48h honor offer</td><td>Ace + Shay</td></tr></table>
+<div class="card" style="margin-top:16px;font-size:13px"><b style="font-family:AS;font-size:17px">Metrics to watch:</b> booking → form start % · start → complete % · green/yellow/red split · time in yellow · bid_lost rate verified vs today · TM invites sent/accepted in first 10 days.</div></section>
+
+<section id="s8"><div class="sh"><span class="num">8</span><h2>Plan + sequence</h2></div>
+<p class="lead">Decisions first, then copy, then build, then a soft launch on new bookings only.</p>
+<div class="tl"><div><b>1. Decide</b><i>Taylor · Allan · Shay</i><br>Green rule, perks gating, grandfathering, invite count, blur vs hide</div>
+<div><b>2. Copy pack</b><i>Taylor + Ace + Jordan</i><br>Landing, app states, Ace templates, form, code of conduct, quiz, TM welcome</div>
+<div><b>3. Build</b><i>Eng</i><br>verified_status, form + API, screening, app states, admin queue, card</div>
+<div><b>4. Wire Ace</b><i>Ace</i><br>Flow lines, 24h reminder, payout gate, yellow review, TM nudges</div>
+<div><b>5. Soft launch</b><i>1-2 weeks</i><br>New bookings only, watch metrics daily</div>
+<div><b>6. Full launch</b><i>Phase 1 → ads</i><br>Grandfather, landing live, TM comms, launch video</div></div>
+<h3 style="margin:30px 0 10px;font-size:20px">Open decisions (owner)</h3>
+<table><tr><th>#</th><th>Decision</th><th>Recommendation</th><th>Owner</th></tr>
+<tr><td>1</td><td>Green rule: 5+ W-2 AND funded, or OR?</td><td>OR, with legit founder + company required either way</td><td>Taylor/Shay</td></tr>
+<tr><td>2</td><td>Are perks verified-only?</td><td>No: public perks stay free, rewards + bonuses gated</td><td>Taylor</td></tr>
+<tr><td>3</td><td>When does the form happen?</td><td>After first booking (main) + anytime on site</td><td>Taylor</td></tr>
+<tr><td>4</td><td>Grandfathering</td><td>Auto-verify anyone with a clean held call, no misrep flags</td><td>Shay</td></tr>
+<tr><td>5</td><td>TM invite count</td><td>5 to start, +5 after 3 good verified founders</td><td>Jordan/Taylor</td></tr>
+<tr><td>6</td><td>Show reward to unverified users?</td><td>Hidden in texts, blurred teaser in app</td><td>Allan/Taylor</td></tr></table></section>
+<div class="foot">Mock built by Ace for Taylor, 12/2. Copy is draft. Nothing here is live in the product, texts or flow.</div>
+</div></body></html>

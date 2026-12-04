@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tastemaker profiles · Atrios</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--ink:#1F1B16;--mut:#6B6357;--line:#E8DFC8;--acc:#8A5A3B}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif}
+header{padding:22px 28px 8px}h1{font:600 30px 'Cormorant Garamond',serif;margin:0}.sub{color:var(--mut);font-size:13px;max-width:880px}
+#tabs{display:flex;gap:8px;flex-wrap:wrap;padding:10px 28px;border-bottom:1px solid var(--line)}
+#tabs a{padding:7px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;background:#fff;font-weight:500}
+#tabs a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{padding:20px 28px 60px}.kpis{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 16px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:160px}.kpi b{display:block;font:600 24px 'Cormorant Garamond',serif}
+.note{background:#FFF7E8;border:1px solid #F0DDB5;border-radius:12px;padding:14px 16px;max-width:760px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #F1EBDD;vertical-align:top}th{font-size:12px;color:var(--mut);font-weight:600;background:#FCFAF6}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}a{color:var(--acc)}.pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#F3EDE1;font-size:12px;margin:1px 2px 1px 0}
+#gate{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:var(--bg)}#gate form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:10px;min-width:300px}
+#gate input{padding:10px;border:1px solid var(--line);border-radius:8px}#gate button{padding:10px;border:0;border-radius:8px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer}
+</style></head><body>
+<div id="gate"><form id="gf"><div style="font:600 24px 'Cormorant Garamond',serif">Tastemaker profiles</div><div class="sub">Same passcode as the Ace Inbox.</div><input id="pc" type="password" autocomplete="current-password"><div id="ge" style="color:#b0553f;font-size:13px"></div><button>Open</button></form></div>
+<header><h1>Tastemaker profiles</h1><div class="sub">Each trial tastemaker's top 20 strongest <b>buyer</b> relationships. Who counts: they've messaged each other both ways on LinkedIn (2+ replies from the person, on 2+ different days, which filters out one-off campaign bursts), the person has a decision-maker title, and they aren't an investor, recruiter, consultant, teammate or vendor. Ranked by relationship score. <span id="upd"></span></div></header>
+<div id="tabs"></div><main id="main"></main>
+<script>
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function dec(B,code){try{const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(code),"PBKDF2",false,["deriveKey"]);const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(B.s),iterations:200000,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["decrypt"]);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(B.i)},key,b64(B.c))))}catch(e){return null}}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D=null,CUR=decodeURIComponent((location.hash||'').slice(1)),CODE=localStorage.getItem('aceinbox_pc');
+try{const p=JSON.parse(localStorage.getItem('acehq_pc')||'null');if(!CODE&&p&&p.c)CODE=p.c}catch(e){}
+function pick(n){CUR=n;location.hash=encodeURIComponent(n);render()}
+function render(){const names=Object.keys(D.tms);if(!D.tms[CUR])CUR=names[0];const t=D.tms[CUR];
+document.getElementById('tabs').innerHTML=names.map((n,i)=>`<a class="${n===CUR?'on':''}" data-i="${i}">${esc(n)}</a>`).join('');
+document.querySelectorAll('#tabs a').forEach(a=>a.onclick=()=>pick(names[+a.dataset.i]));
+let h=`<div class="kpis"><div class="kpi"><b>${t.two_way}</b>two-way LinkedIn relationships</div><div class="kpi"><b>${t.qualifying}</b>are buyers</div><div class="kpi"><b>${t.top.length}</b>shown</div></div>`;
+if(t.note)h+=`<div class="note">${esc(t.note)}</div>`;
+if(t.top.length)h+=`<table><tr><th>#</th><th>Name</th><th>Title</th><th>Company</th><th>Possible vendor fit</th><th>Messages (them / TM)</th><th>Last DM</th><th>Score</th></tr>${t.top.map((p,i)=>`<tr><td class="n">${i+1}</td><td>${p.li?`<a href="${esc(p.li)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}</td><td>${esc(p.title)}</td><td>${esc(p.company)}</td><td>${(p.fit||'').split(', ').filter(Boolean).map(v=>`<span class="pill">${esc(v)}</span>`).join('')}</td><td class="n">${p.inb} / ${p.outb}</td><td class="n">${esc(p.last)}</td><td class="n">${Number(p.score).toFixed(2)}</td></tr>`).join('')}</table><div class="sub" style="margin-top:10px">Vendor fit is a first pass based on title, not a verified qualification. Ace checks each vendor's actual criteria before any intro.</div>`;
+document.getElementById('main').innerHTML=h}
+async function load(){const B=await (await fetch('data.json?v='+Date.now(),{cache:'no-store'})).json();const d=await dec(B,CODE||'');if(!d){document.getElementById('gate').style.display='flex';return false}D=d;document.getElementById('gate').style.display='none';document.getElementById('upd').textContent='Updated '+new Date(d.gen).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'.';render();return true}
+document.getElementById('gf').onsubmit=async e=>{e.preventDefault();CODE=document.getElementById('pc').value.trim();if(await load())localStorage.setItem('aceinbox_pc',CODE);else document.getElementById('ge').textContent='Wrong passcode'};
+load();
+</script></body></html>
